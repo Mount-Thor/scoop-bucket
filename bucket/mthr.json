@@ -1,12 +1,12 @@
 {
-  "version": "0.3.99",
+  "version": "0.3.100",
   "description": "Mount Thor customer CLI for registration, API keys, sessions, bare-metal machines, and VM workflows",
   "homepage": "https://mountthor.com",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://get.mountthor.com/mthr/v0.3.99/mthr-x86_64-pc-windows-msvc.zip",
-      "hash": "b142a634b75ebe2f0012baf320bf7e04ac5dec4a3c757b04fb57a6a4c7074b26"
+      "url": "https://get.mountthor.com/mthr/v0.3.100/mthr-x86_64-pc-windows-msvc.zip",
+      "hash": "7dde8f7f7ea410c868747f8cbca73ab8ffd7d538702910022686867692191a14"
     }
   },
   "extract_dir": "mthr-x86_64-pc-windows-msvc",
